@@ -1,0 +1,42 @@
+results/*
+results_replica/*
+results_ft_hyperparam/
+results_ft_hyperparam_pp/
+results_joined/
+results_cleaned/
+results_PNAS_revision/
+results_PNAS_no_revision/
+logs/*
+data_backup_*/
+
+BERT_models/*
+
+# Keep username mapping secure (allows de-anonymization)
+username_mapping_*.json
+
+preprocessing/parse_reddit_data.py
+developer_only_files/
+
+# Editor swap files
+*.sw[mnop]
+
+# Claude Code session files
+.claude/
+
+
+# Large binary/container files
+*.sif
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+*.json
+!user_batches.json
+*.json.lock
+*.csv
+*.png
+*.txt
+*.slurm
+# Backup files (non-anonymized)
+data/*/posts_backup_nonanon.pkl
